@@ -21,10 +21,10 @@ df.reset_index(inplace=True) # 將日期索引轉為欄位
 
 # --- Step 3: 連線至 Azure SQL Database ---
 # 請替換為你的 Azure SQL 伺服器資訊
-server = 'your_server.database.windows.net'
-database = 'your_database'
-username = 'your_username'
-password = 'your_password'
+server = 'zoozoo2655.database.windows.net'
+database = 'free-sql-db-8183410'
+username = 'sqladmin'
+password = '!Steven26555566'
 driver = '{ODBC Driver 17 for SQL Server}'
 
 params = f"DRIVER={driver};SERVER={server};PORT=1433;DATABASE={database};UID={username};PWD={password}"
